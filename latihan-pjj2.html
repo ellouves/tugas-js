@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan PJJ</title>
+</head>
+<body>
+    <script>
+        // LATIHAN 1: HITUNG LUAS
+        function hitungLuas(panjang, lebar) {
+        return panjang*lebar;
+        }
+
+        let hasilLuas = hitungLuas(15, 4);
+        console.log('Luas: ' + hasilLuas + " cm2");
+
+        // LATIHAN 2: KONVERSI SUHU
+        function celsiusKeFahrenheit(celsius) {
+        return (celsius*9/5) + 32;
+        }
+
+        console.log(celsiusKeFahrenheit(2));
+        console.log(celsiusKeFahrenheit(6));
+        console.log(celsiusKeFahrenheit(43));
+
+        // LATIHAN 3: TOTAL BELANJA
+        const totalBelanja = function(harga, jumlah, diskonPersen) {
+        let subTotal = harga*jumlah;
+        let diskon = subTotal*(diskonPersen/100);
+        return subTotal - diskon; 
+        }
+
+        let total = totalBelanja(175000, 4, 10);
+        console.log('Total: Rp. ' + total);
+    </script>
+</body>
+</html>

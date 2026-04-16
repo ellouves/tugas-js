@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan PJJ</title>
+</head>
+<body>
+    <script>
+        // LATIHAN 1: SALAM PAGI
+        function salamPagi(nama) {
+        console.log("Selamat pagi, " + nama + "! " + "Semangat belajar hari ini!");
+        }
+
+        salamPagi("Elvira");
+        salamPagi("Athifah");
+        salamPagi("Balqis");
+
+        // LATIHAN 2: KALKULATOR PERKALIAN
+        function kali(a, b) {
+        console.log(a + " x " + b + " = " + (a*b));
+        }
+
+        kali(9, 5 );
+        kali(7, 3);
+        kali(4, 8);
+
+        // LATIHAN 3: CEK USIA
+        function cekUsia(nama, usia) {
+        if(usia >= 17){
+        console.log(nama + " sudah boleh membuat KTP!");
+        } else{
+        console.log(nama + " belum cukup umur. Tunggu " + (17-usia) + " tahun lagi");
+        }
+        }
+
+        cekUsia("Athifah", 17);
+        cekUsia("Balqis", 15);
+    </script>
+</body>
+</html>
